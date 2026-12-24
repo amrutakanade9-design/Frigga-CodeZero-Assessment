@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frigga CodeZero Assessment</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:#0b1020;color:#eef2ff;line-height:1.6}
+header{padding:65px 8%;background:linear-gradient(120deg,#172554,#312e81,#581c87)}
+header p{color:#c7d2fe}
+h1{font-size:clamp(32px,5vw,52px);margin:10px 0}
+main{max-width:1100px;margin:auto;padding:35px 22px}
+h2{margin-top:38px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px}
+.card{background:#151d33;border:1px solid #293653;border-radius:14px;padding:20px}
+.number{font-size:32px;font-weight:700}
+.pass{color:#4ade80}.fail{color:#fb7185}.partial{color:#fbbf24}
+a{color:#a5b4fc;text-decoration:none}
+a:hover{text-decoration:underline}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.item{background:#151d33;padding:16px;border-radius:10px;border:1px solid #293653}
+img{width:100%;border-radius:10px;border:1px solid #334155}
+footer{text-align:center;padding:30px;color:#94a3b8}
+small{color:#94a3b8}
+</style>
+</head>
+<body>
+<header>
+<p>SOFTWARE TEST ENGINEER INTERN ASSESSMENT</p>
+<h1>Frigga CodeZero Assessment</h1>
+<p>Independent testing, verification and documentation of the CodeZero VS Code extension.</p>
+<p>Extension: CodeZero | Version: 2.3.9</p>
+</header>
+<main>
+<h2>Testing Summary</h2>
+<div class="stats">
+<div class="card"><div class="number pass">24</div>Passed</div>
+<div class="card"><div class="number fail">1</div>Failed</div>
+<div class="card"><div class="number partial">5</div>Partial</div>
+<div class="card"><div class="number">30</div>Total test cases</div>
+</div>
+
+<h2>Key Findings</h2>
+<div class="card">
+<ul>
+<li>C003: Repository indexing unavailable.</li>
+<li>C004: Indexed repository overview unavailable.</li>
+<li>C018: Source line-count discrepancy.</li>
+<li>C025: Full recursive content analysis not demonstrated.</li>
+<li>C028: OpenRouter free-model quota exhausted.</li>
+<li>C030: Post-restart panel usability not independently confirmed.</li>
+</ul>
+<p>No confirmed CodeZero software defect was established solely from these observations.</p>
+</div>
+
+<h2>Assessment Documents</h2>
+<div class="links">
+<a class="item" href="README.md">Project README</a>
+<a class="item" href="06_Initial_Assessment_Report.txt">Final Assessment Report</a>
+<a class="item" href="02_Code0_Test_Cases.csv">Test Cases CSV</a>
+<a class="item" href="03_Scenario_Coverage_Matrix.csv">Scenario Coverage Matrix</a>
+<a class="item" href="01_Environment_Report.txt">Environment Report</a>
+<a class="item" href="14_Interaction_Test_Results.txt">Interaction Test Results</a>
+<a class="item" href="FRIGGA_CODE0_FINAL_ASSESSMENT.zip">Download Assessment ZIP</a>
+</div>
+
+<h2>Evidence Screenshots</h2>
+<div class="links">
+<div class="item"><p>Connected Repository</p><a href="Evidence/01_CodeZero_Connected_Repository.png"><img src="Evidence/01_CodeZero_Connected_Repository.png" alt="Connected repository evidence"></a></div>
+<div class="item"><p>Repository Analysis</p><a href="Evidence/02_CodeZero_Repository_Analysis.png"><img src="Evidence/02_CodeZero_Repository_Analysis.png" alt="Repository analysis evidence"></a></div>
+<div class="item"><p>File Investigation</p><a href="Evidence/03_CodeZero_File_Investigation.png"><img src="Evidence/03_CodeZero_File_Investigation.png" alt="File investigation evidence"></a></div>
+</div>
+</main>
+<footer>Frigga CodeZero Assessment | Software Testing Documentation</footer>
+</body>
+</html>
