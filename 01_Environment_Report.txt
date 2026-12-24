@@ -1,0 +1,44 @@
+﻿FRIGGA CLOUD LABS - CODE0 ASSESSMENT
+====================================
+Generated: 12/24/2026 19:15:54
+
+OPERATING SYSTEM
+Name: Microsoft Windows 11 Home Single Language
+Version: 10.0.26300
+Architecture: AMD64
+
+VS CODE VERSION
+1.139.1
+04c0d99f4fb0d8afe6ce4f0c58e31e183ac3e4b1
+x64
+
+PYTHON VERSION
+Python 3.14.7
+
+GIT VERSION
+Not available: The term 'git' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+
+CODE0 EXTENSION
+Code0 extension not identified through VS Code CLI. Verify manually.
+
+ALL INSTALLED EXTENSIONS
+ms-python.debugpy@2026.6.0
+ms-python.python@2026.14.0
+ms-python.vscode-pylance@2026.4.1
+ms-python.vscode-python-envs@1.46.0
+
+GIT BRANCH
+Not available: The term 'git' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+
+GIT REMOTE
+Not available: The term 'git' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+
+GIT WORKING TREE STATUS
+Not available: The term 'git' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+
+PROJECT PATH
+C:\Users\SOMNATH\OneDrive\Desktop\VetCare
+
+NOTE:
+Verify the Code0 extension version manually if it was not detected.
+Do not share credentials, access tokens or passwords in assessment evidence.

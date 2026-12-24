@@ -1,0 +1,4 @@
+C016 - FOLLOW-UP QUESTION
+CodeZero explained dispatch_request() in simpler terms after the earlier
+Flask request lifecycle question. The response retained the previous context.
+Observed result: PASS.

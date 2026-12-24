@@ -1,0 +1,5 @@
+C028 - USABILITY AND RESPONSE FEEDBACK
+CodeZero displayed a waiting status and an OpenRouter error message.
+The provider reported its free-model daily limit was exhausted (50/50).
+Final AI response completion could not be verified.
+Observed result: PARTIAL.

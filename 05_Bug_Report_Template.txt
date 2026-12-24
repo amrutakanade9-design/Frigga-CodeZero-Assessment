@@ -1,0 +1,42 @@
+﻿FRIGGA - CODE0 BUG REPORT TEMPLATE
+==================================
+
+Bug ID:
+Title:
+Date:
+Code0 version:
+VS Code version:
+Operating system:
+
+Severity: Critical / High / Medium / Low
+Priority: P1 / P2 / P3 / P4
+
+Preconditions:
+[Describe setup]
+
+Steps to reproduce:
+1.
+2.
+3.
+
+Expected result:
+[What should happen]
+
+Actual result:
+[What actually happened]
+
+Reproducibility:
+[Always / Sometimes / Once]
+
+Evidence:
+[Attach screenshot or recording]
+
+Independent verification:
+[Explain how the issue was confirmed]
+
+Status:
+[New / Reproduced / Not reproducible / Fixed / Retest pending]
+
+IMPORTANT:
+Report a bug only after reproducing it.
+Classify feature requests and usability suggestions separately.

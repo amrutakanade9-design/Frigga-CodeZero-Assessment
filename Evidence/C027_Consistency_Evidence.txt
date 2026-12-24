@@ -1,0 +1,5 @@
+C027 - CONSISTENCY
+CodeZero explained that __call__() delegates to wsgi_app(), while
+wsgi_app() handles the WSGI request lifecycle. Both answers agreed on
+the responsibilities and source locations.
+Observed result: PASS.

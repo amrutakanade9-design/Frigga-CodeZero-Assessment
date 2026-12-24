@@ -1,0 +1,84 @@
+﻿FRIGGA - CODE0 USAGE EXAMPLES
+=============================
+
+Record 3-5 real examples. Do not invent Code0 responses.
+
+EXAMPLE 1 - REPOSITORY UNDERSTANDING
+Question:
+[Enter exact question]
+
+Code0 response:
+[Paste actual response]
+
+Independent verification:
+[File, line or configuration checked]
+
+Result:
+[Accurate / Partially accurate / Inaccurate]
+
+Evidence:
+[Evidence filename]
+
+EXAMPLE 2 - FILE OR FUNCTION INVESTIGATION
+Question:
+[Enter exact question]
+
+Code0 response:
+[Paste actual response]
+
+Independent verification:
+[Source file and implementation checked]
+
+Result:
+[Accurate / Partially accurate / Inaccurate]
+
+Evidence:
+[Evidence filename]
+
+EXAMPLE 3 - CROSS-FILE INVESTIGATION
+Question:
+[Enter exact question]
+
+Code0 response:
+[Paste actual response]
+
+Independent verification:
+[Related files and references checked]
+
+Result:
+[Accurate / Partially accurate / Inaccurate]
+
+Evidence:
+[Evidence filename]
+
+EXAMPLE 4 - DEPENDENCY INVESTIGATION
+Question:
+[Enter exact question]
+
+Code0 response:
+[Paste actual response]
+
+Independent verification:
+[Dependency file checked]
+
+Result:
+[Accurate / Partially accurate / Inaccurate]
+
+Evidence:
+[Evidence filename]
+
+EXAMPLE 5 - FOLLOW-UP OR ERROR RECOVERY
+Question:
+[Enter exact question]
+
+Code0 response:
+[Paste actual response]
+
+Independent verification:
+[Describe verification]
+
+Result:
+[Accurate / Partially accurate / Inaccurate]
+
+Evidence:
+[Evidence filename]

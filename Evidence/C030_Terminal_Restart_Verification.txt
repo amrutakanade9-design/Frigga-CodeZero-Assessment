@@ -1,0 +1,6 @@
+C030 - SESSION RESTART
+PowerShell verification confirmed VS Code processes were running,
+the Public_Test_Repository path was valid, CodeZero 2.3.9 was installed,
+and the Git working tree was clean after restart.
+CodeZero panel usability after restart was not independently confirmed.
+Observed result: PARTIAL.

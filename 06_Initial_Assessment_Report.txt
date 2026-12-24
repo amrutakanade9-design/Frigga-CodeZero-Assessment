@@ -1,0 +1,84 @@
+﻿FRIGGA CLOUD LABS
+SOFTWARE TEST ENGINEER INTERN ASSESSMENT
+CODEZERO VS CODE EXTENSION - FINAL TEST REPORT
+
+Date: 24 December 2026
+
+PROJECT UNDER TEST
+CodeZero VS Code Extension
+Version: 2.3.9
+Public test repository: https://github.com/pallets/flask
+
+TEST EXECUTION SUMMARY
+Total test cases: 30
+PASS: 24
+FAIL: 1
+PARTIAL: 5
+NOT RUN: 0
+
+TEST FINDINGS
+
+C003 - FAIL
+The local repository was accessible, but CodeZero organisation-level
+repository listing reported zero indexed repositories. Local checkout
+access and server-side repository indexing are distinct capabilities.
+
+C004 - PARTIAL
+Local repository files were accessible, but indexed repository overview
+functionality was unavailable.
+
+C018 - PARTIAL
+A source line-count discrepancy was observed. A fixture location and
+other source references were checked. The discrepancy was not treated
+as a confirmed functional defect.
+
+C025 - PARTIAL
+Repository folders and files could be enumerated, but comprehensive
+recursive content analysis by CodeZero was not fully demonstrated.
+
+C028 - PARTIAL
+CodeZero displayed waiting and error feedback. OpenRouter reported that
+the free-model daily request limit had been exhausted (50/50), preventing
+verification of final response completion.
+
+C030 - PARTIAL
+VS Code restart, repository path, and CodeZero extension installation
+were verified through PowerShell. CodeZero panel usability after restart
+was not independently confirmed.
+
+OTHER TEST RESULTS
+The remaining recorded tests are marked PASS in the test case CSV.
+Their results should be interpreted according to their individual
+evidence and remarks.
+
+BUG REPORTING
+No confirmed CodeZero software defect has been established solely from
+the observations above. Repository indexing and OpenRouter quota
+limitations are recorded as observed limitations, not confirmed bugs.
+
+ENVIRONMENT AND REPOSITORY
+VS Code version: 1.139.1
+CodeZero extension: 2.3.9
+Git repository: pallets/flask
+Branch: main
+Working tree: clean at the recorded verification.
+
+IMPORTANT DISTINCTION
+VetCare automated checks (119/119) and admin checks (17/17) relate
+only to the separate VetCare application. They are not CodeZero test
+results and are excluded from the CodeZero pass count.
+
+DELIVERABLES
+01_Environment_Report.txt
+02_Code0_Test_Cases.csv
+03_Scenario_Coverage_Matrix.csv
+04_Code0_Usage_Examples.txt
+05_Bug_Report_Template.txt
+Evidence folder and supporting verification records
+Public_Test_Repository
+
+FINAL STATUS
+24 PASS, 1 FAIL, 5 PARTIAL, 0 NOT RUN.
+
+Prepared for the Frigga Cloud Labs Software Test Engineer Intern
+assessment. Findings are limited to the tests and evidence recorded.
