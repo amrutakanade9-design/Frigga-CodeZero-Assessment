@@ -1,4 +1,4 @@
-# Frigga Cloud Labs - CodeZero Assessment
+﻿# Frigga Cloud Labs - CodeZero Assessment
 
 Software Test Engineer Intern Assessment.
 
@@ -11,9 +11,9 @@ Software Test Engineer Intern Assessment.
 
 | Result | Count |
 |---|---:|
-| PASS | 24 |
+| PASS | 23 |
 | FAIL | 1 |
-| PARTIAL | 5 |
+| PARTIAL | 6 |
 | NOT RUN | 0 |
 | Total | 30 |
 
@@ -37,4 +37,5 @@ No confirmed CodeZero software defect was established solely from these observat
 
 ## Important Note
 VetCare application checks are separate from CodeZero test results and are not included in the CodeZero test summary.
+
 
